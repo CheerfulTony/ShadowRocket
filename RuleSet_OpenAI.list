@@ -1,16 +1,20 @@
-# ChatGPT / OpenAI
+# ChatGPT / Codex / OpenAI
+# chatgpt.com also covers ws.chatgpt.com (WebSocket over TCP 443).
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN,chat.com
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,openaiassets.blob.core.windows.net
+DOMAIN,oaisidekickupdates.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
 
 # Authentication / Security
@@ -38,6 +42,8 @@ DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,js.stripe.com
 DOMAIN-SUFFIX,ct.sendgrid.net
 
